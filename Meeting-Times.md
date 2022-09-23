@@ -1,5 +1,3 @@
-# Meeting Times:
-
 Tuesday:    4:45 - 5pm     Quick Scrum Meeting
 
 Wednesday:  7 - 7:15pm     Quick Scrum Meeting
