@@ -161,3 +161,19 @@ cut “find themselves”
 Be more specific of what sort of information is needed
 “Isn’t what they thought” doesn’t focus down to the problem.
 
+# 9/25 Agenda
+Expected meeting time 1-1:30pm
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Project Deliverable 0
+
+#### Combine individual efforts (5min)
+This should take care of most of the Deliverable 0, only leaving the "YourApp" step and a few user stories.
+
+#### Finishing Last part (25min)
+Consider splitting up and individually writing on a piece of paper how to diagram the app, then discussing features to have in the deliverable 0 version. Need to not get too caught up on being specific.
