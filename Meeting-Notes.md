@@ -80,4 +80,84 @@ As the feedback stated, the paragraph isn’t needed and the slogan needs a bit 
 
 See [Student amp](https://www.benjixie.com/project/studentamp/)
 
+# 9/23 Agenda 						
+
+Expected meeting time 
+3 - 4pm
+
+Attendees:
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Double check
+Start time: When Greg shows up
+
+Double check with Greg about the wiki, new problem document and how he wants us to keep the agenda/agenda notes updated on the github.
+
+### Rehash novel solution consideration
+Estimated time: 5-10min
+
+Check in with members about how to shift the direction of the project.
+
+### Project Deliverable 0
+Estimated time: Until done
+
+Link to [Project Description document](https://docs.google.com/document/d/1U51Siocnutjljc8biS-eo-1liCTywqzYiZPWwgBwan4/edit) and [Project Description Template](https://docs.google.com/document/d/1BkbGyTv-QmIJ5rDJyvYoS-gKVTkuGr98zF7F9-JuyKQ/edit#) for convenience,
+
+In both Project Description and User Stories, several sections that we can section off parts and perform them independently.
+
+If time is expected to run over too much, agree on delegating some work and push remaining to Sunday meeting.
+
+### Meeting Notes
+
+Leaving application name as Rate My Course for now as a work in progress name, might come up with Umaine themed name later on
+
+Possibly ask users how many courses they’ve taken in a field of study previously?
+
+The problem statement needs to focus on the core reasons why a problem is occurring and how our system is fundamentally solving the issue at hand
+
+Owen and Troy will fix the minor issues with the problem statement by Sunday
+
+Owen, Troy, and Brennan will each focus on a prior solution to the problem we’re trying to solve
+
+Graham will focus on User Stories for Sunday(I’ll try to get at the minimum ten done for myself)
+
+Proj statement feedback:
+
+This is a good start and you can submit updates within one week for a regrade as per the syllabus. There is a good underlying problem here: students are the best, freshest source of information about courses, but other students have trouble accessing that and might make better course decisions. The problem statement needs revision to reduce redundancy and instead go into more detail about what specific information is needed/useful and what is hard about getting it (e.g. students vary so someone’s knowledge/experience might not fit mine)). EG It is hard to know how much work a course will be, and it’s hard to match to peers that are like me and hear from them. What is the specific information and make a stronger, direct case on why knowing that is important and what students will do with it and what the benefits might be. 
+
+Consider reframing to have students share information with each other and with instructors/advisors, so everyone can understand courses better and take action to make them better.
+The consequence of needing to drop the class is weak unless it happens after the deadline. Some stronger consequences are students with jobs really needing to balance their time commitments and potentially failing classes; dealing with potential uncertainty/managing risk around when to do assignments and readings seems like another way to frame the underlying problem.
+ 1 point for the meetings schedule and communications policies on your Github wiki, minus any deductions for not addressing everything in their corresponding sections above.
+-.2 missing another standup time besides Sunday
+Move your schedules to the Wiki, not as files in the repo
+0.5 points for listing your team members' names and roles
+0.5 points for your team name and a coherent mission statement
+Not clear which of the statements is the mission statement.
+“Class is hard, let's not make it harder.” This is incoherent because it’s not clear what you are doing, instead it is negatively phrased
+The closest to a mission statement I see is “promoting academic well-being and success among students”
+A mission statement like “students helping students..." might fit better
+3 points (points will be deducted for problem statements that are unclear, verbose, logically flawed, or present a solution) for a clear, concise, logically sound problem statement that defines: 
+the problem being solved
+~”Not knowing things about the course”
+-.3 be more specific about what is problematic or what 
+its consequences in the world
+-.2 include more of the severe consequences, like losing money, or dropping out of school because they think they can’t do it when they just took on too much
+the things that cause the problem
+-.3 be more specific about what information is needed
+and why existing solutions don't resolve the problem
+-.75 The problem statement is verbose and redundant e.g. 
+“Students may find it difficult to blindly walk into an elective they don't know much about,” to blindly walk into and they don't know much about communicate the same thing.
+after they realize -> when 
+cut “find themselves”
+“Advisors can always give out advice regarding course loads and descriptions but they can only offer their perspective from an advisor or instructor position most of the time. Students who have recently taken the course have a fresher experience.” -> Advisors know <things> but not what fresh students know: <what fresh students know>
+              Cut “with a lack of initial understanding”
+
+-.2 in the final question specify the causes that your team can address to make a better solution to the problem
+
+
+Be more specific of what sort of information is needed
+“Isn’t what they thought” doesn’t focus down to the problem.
 
