@@ -177,3 +177,19 @@ This should take care of most of the Deliverable 0, only leaving the "YourApp" s
 
 #### Finishing Last part (25min)
 Consider splitting up and individually writing on a piece of paper how to diagram the app, then discussing features to have in the deliverable 0 version. Need to not get too caught up on being specific.
+
+### Meeting Notes
+
+Potential name for website(if we veer away from Umaine system): Course Gauge
+
+Group Deliverable: Design Your Team complete and Troy will submit revisions tonight
+
+Look Group Deliverable 1: so we can discuss on Tuesday. Due October 1st
+
+Add User stories to the user stories document or revise the user stories already on the document as you see fit. We want to get at least 15.
+
+We will submit group deliverable 0 tuesday during meeting or sooner if we see fit
+
+Graham will create a series of short paragraphs describing the features of the website
+
+Owen, Troy, and Brennan will each come up with a way in which our app will be different/better than previous solutions
