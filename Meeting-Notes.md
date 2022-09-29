@@ -193,3 +193,24 @@ We will submit group deliverable 0 tuesday during meeting or sooner if we see fi
 Graham will create a series of short paragraphs describing the features of the website
 
 Owen, Troy, and Brennan will each come up with a way in which our app will be different/better than previous solutions
+
+# 9/29 Agenda
+Expected meeting time 4:50-5:30pm
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Zenhub Discussion (and how to use it) 5-10min
+
+### Project Deliverable 1 (20min)
+
+ - Analyze what we need to do and how many documents it will take.
+ - Decide if in-person meeting will be necessary, or if it would be a good idea to start to get into the habit.
+
+### Basics of webserver (any remaining time the team is willing to donate)
+
+ - Get everyone on board with a basic webserver that we can manipulate through github
+ - Decide what programming systems to use (need to double check with instructor to make sure if we're allowed to not use react).
