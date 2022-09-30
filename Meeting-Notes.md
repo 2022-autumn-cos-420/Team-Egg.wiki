@@ -214,3 +214,25 @@ Attendees (will be updated if someone can't make it):
 
  - Get everyone on board with a basic webserver that we can manipulate through github
  - Decide what programming systems to use (need to double check with instructor to make sure if we're allowed to not use react).
+
+# 9/30 Agenda
+Expected meeting time 3-4pm (but many members will arrive early)
+**Meeting is in person, Boardman Lab 1st Floor**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Deliverable 0 Corrections: Unknown expected time
+ - There doesn't seem to be much to correct
+
+### Project initial steps: 30min
+ - Initial repository needs to be set up
+ - Make sure everyone can properly start programming.
+ - Go over the technical flow of the web app framework.
+
+### Deliverable 1: Remaining time
+ - New due date is the 4th, no need to panic too much. That said, let's try to get ahead of the curve.
+ - Delegate any remaining parts of SRS Document to be done by Sunday
