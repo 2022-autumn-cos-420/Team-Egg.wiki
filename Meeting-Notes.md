@@ -215,7 +215,7 @@ Attendees (will be updated if someone can't make it):
  - Get everyone on board with a basic webserver that we can manipulate through github
  - Decide what programming systems to use (need to double check with instructor to make sure if we're allowed to not use react).
 
-9/29 Meeting Notes
+### 9/29 Meeting Notes
 
 Our Friday meeting tomorrow will be in-person in Boardman. Friday meeting will be our designated in-person/study time meeting
 
@@ -243,7 +243,7 @@ Attendees (will be updated if someone can't make it):
  - New due date is the 4th, no need to panic too much. That said, let's try to get ahead of the curve.
  - Delegate any remaining parts of SRS Document to be done by Sunday
 
-9/30 Meeting Notes
+### 9/30 Meeting Notes
 
 We need to talk to Dr. Nelson about the project description differences feedback
 
