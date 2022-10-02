@@ -236,3 +236,26 @@ Attendees (will be updated if someone can't make it):
 ### Deliverable 1: Remaining time
  - New due date is the 4th, no need to panic too much. That said, let's try to get ahead of the curve.
  - Delegate any remaining parts of SRS Document to be done by Sunday
+
+# 10/2 Agenda
+Meeting Time: 1pm
+**Meeting is Online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### SRS Document ~30min
+ - Fill in any gaps we have remaining
+ - Update Table of Contents to be accurate
+
+### Sprint Backlog & Sprint Review ~20min
+ - Decide how to categorize tasks and fill out documents.
+ - Since we're adding things after we've already done several "sprint" things, need to consider a good policy of how we update the document in the future. Who updates the document? When will it be updated? Etc.
+
+### The App itself 10+ min
+ - Questions regarding interaction between react and express, nodejs, etc.
+ - Did Troy get the initial commit and the remote server working? (I sure hope I will)
+ - Making sure everyone can clone from the repository and start programming features.
