@@ -215,6 +215,12 @@ Attendees (will be updated if someone can't make it):
  - Get everyone on board with a basic webserver that we can manipulate through github
  - Decide what programming systems to use (need to double check with instructor to make sure if we're allowed to not use react).
 
+9/29 Meeting Notes
+
+Our Friday meeting tomorrow will be in-person in Boardman. Friday meeting will be our designated in-person/study time meeting
+
+Pick two categories in the SRS to write by tomorrow
+
 # 9/30 Agenda
 Expected meeting time 3-4pm (but many members will arrive early)
 **Meeting is in person, Boardman Lab 1st Floor**
@@ -236,6 +242,22 @@ Attendees (will be updated if someone can't make it):
 ### Deliverable 1: Remaining time
  - New due date is the 4th, no need to panic too much. That said, let's try to get ahead of the curve.
  - Delegate any remaining parts of SRS Document to be done by Sunday
+
+9/30 Meeting Notes
+
+We need to talk to Dr. Nelson about the project description differences feedback
+
+Ask Dr. Nelson about the lack of a submission link on brightspace
+
+Check with Dr. Nelson about comment on Solution 1: replace with Miro link
+
+The sprint backlog should consist of all tasks, not just programming. Will include any other tasks like revisions on docs, like user stories or SRS
+
+Everyone will run through the React tutorial(link in the discord)
+
+Owen, Graham, and Brennan will contribute to the SRS doc for Sunday’s meeting
+
+Troy will get the application’s server going over the weekend
 
 # 10/2 Agenda
 Meeting Time: 1pm
