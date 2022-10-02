@@ -281,3 +281,14 @@ Attendees (will be updated if someone can't make it):
  - Questions regarding interaction between react and express, nodejs, etc.
  - Did Troy get the initial commit and the remote server working? (I sure hope I will)
  - Making sure everyone can clone from the repository and start programming features.
+
+### 10/2 Meeting Notes
+
+Finished SRS document 
+
+Updated Product Backlog
+
+Made Sprint backlog 1
+
+Meet in Boardman Hall for back end crash course tomorrow
+
