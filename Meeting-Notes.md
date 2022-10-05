@@ -292,3 +292,9 @@ Made Sprint backlog 1
 
 Meet in Boardman Hall for back end crash course tomorrow
 
+# 10/5 Agenda
+Meeting Time: 7pm
+**Meeting is Online, Discord**
+
+### Product and Sprint Backlog 2 (15min)
+ - Just a quick discussion of what to put into each document to start.
