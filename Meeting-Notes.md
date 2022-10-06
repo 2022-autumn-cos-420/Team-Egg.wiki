@@ -298,3 +298,7 @@ Meeting Time: 7pm
 
 ### Product and Sprint Backlog 2 (15min)
  - Just a quick discussion of what to put into each document to start.
+
+### 10/6 Meeting Notes
+
+Made Sprint backlog 2 and Product backlog 2 specifically regarding presentation items
