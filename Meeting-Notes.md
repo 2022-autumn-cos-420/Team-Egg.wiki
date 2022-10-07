@@ -312,6 +312,13 @@ Made Sprint backlog 2 and Product backlog 2 specifically regarding presentation 
 
 # 10/7 Agenda
 Meeting Time: 3pm
+**Meeting is Online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
 
 ### Presentation 
 
