@@ -299,6 +299,28 @@ Meeting Time: 7pm
 ### Product and Sprint Backlog 2 (15min)
  - Just a quick discussion of what to put into each document to start.
 
+# 10/6 Agenda
+Meeting Time: 4:50pm
+**Meeting is Online, Discord**
+
+### Update Product and Sprint backlog II
+ - Presentation due date is looming, top priority is to handle that.
+
 ### 10/6 Meeting Notes
 
 Made Sprint backlog 2 and Product backlog 2 specifically regarding presentation items
+
+# 10/7 Agenda
+Meeting Time: 3pm
+
+### Presentation 
+
+#### Discussing the target market (10min)
+ - This shouldn't take long, but we need to decide who we're theoretically selling this app to or how it's going to be funded.
+
+#### Working on individual parts. (Until done or 40min)
+ - Split into groups of two. Two people working on the synopsis and two people working on the taskflow/ui diagram.
+ - Aim to have presentation (the slides at least) done by this session.
+
+#### Presentation discussion. (Remaining time)
+ - Before passing this off to Troy and Owen, need to agree on points to bring up and the general organization of the slides. Make sure we're checking off all the requirements.
