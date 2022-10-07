@@ -315,7 +315,6 @@ Meeting Time: 3pm
 **Meeting is Online, Discord**
 
 Attendees (will be updated if someone can't make it):
-- Owen Bellow
 - Brennan Poitras
 - Troy Schotter
 - Graham Bridges
@@ -331,3 +330,18 @@ Attendees (will be updated if someone can't make it):
 
 #### Presentation discussion. (Remaining time)
  - Before passing this off to Troy and Owen, need to agree on points to bring up and the general organization of the slides. Make sure we're checking off all the requirements.
+
+###10/7 Meeting Notes
+
+Remember to not lose track of the problem statement while in development
+
+Make the product backlog more clear on what we have completed
+
+Product backlog should be filled with everything we’re planning to do by the end of the course
+
+Project Proposal Presentation pushed back to Wednesday, 10/12
+
+Owen wasn’t able to make this meeting
+For Sunday, Graham and Owen will work on the UI presentation slides and Troy and Brennan will work on the introductory/project slides
+
+Need to work on how to make better use of the kanban board
