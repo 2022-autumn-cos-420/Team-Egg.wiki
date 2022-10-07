@@ -331,7 +331,7 @@ Attendees (will be updated if someone can't make it):
 #### Presentation discussion. (Remaining time)
  - Before passing this off to Troy and Owen, need to agree on points to bring up and the general organization of the slides. Make sure we're checking off all the requirements.
 
-###10/7 Meeting Notes
+### 10/7 Meeting Notes
 
 Remember to not lose track of the problem statement while in development
 
