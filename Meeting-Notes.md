@@ -363,3 +363,8 @@ Attendees (will be updated if someone can't make it):
 
 ### Homework 2
  - Anybody in panic mode?
+
+### 10/11 Meeting Notes
+
+Troy and Owen will meet at 12:00 tomorrow to record the Project Proposal Presentation
+
