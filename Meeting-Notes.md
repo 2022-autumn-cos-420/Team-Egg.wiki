@@ -345,3 +345,21 @@ Owen wasn’t able to make this meeting
 For Sunday, Graham and Owen will work on the UI presentation slides and Troy and Brennan will work on the introductory/project slides
 
 Need to work on how to make better use of the kanban board
+
+# 10/11 Agenda
+Meeting Time: 5pm
+**Meeting is Online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Presentation
+ - How are people doing on their slides?
+ - Set up plan of who is in charge of getting them together and by what time to get them together by.
+ - Set up time to create presentation (likely on Wednesday).
+
+### Homework 2
+ - Anybody in panic mode?
