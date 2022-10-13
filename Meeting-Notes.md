@@ -368,3 +368,38 @@ Attendees (will be updated if someone can't make it):
 
 Troy and Owen will meet at 12:00 tomorrow to record the Project Proposal Presentation
 
+# 10/13 Agenda
+Meeting Time: 5pm
+**Meeting is Online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Deliverable 2 Requirements
+
+Lots to do here. 
+
+First we need to add all tasks we want to do to the Kanban Board, Sprint, and Product Backlog Document. (20min) 
+
+From there we can start deciding how to delegate, what to prioritize, and what needs to be done as a group. (20min)
+
+Actually doing these tasks can wait depending on how long it takes to get ourselves organized.
+
+Easy Tasks
+ - Correct based on feedback on Deliverable 1
+ - Sprint & Product Backlog
+ - Kanban Board
+ - Sprit Review
+ - Github contribution (make sure people are hitting that "commit" button as we program)
+
+Hard Tasks
+ - Fill in rest of SRS and correct mistakes
+ - Architecture design document (which includes a "UML package diagram"). Greg has this https://docs.google.com/document/d/1S7R3Tt6wKMN1nIgka4z8HZBGtxmpXdrA/edit as a template to use.
+ - Lots of Use Case Diagrams/Models. We need 10-20 use case descriptions and 2-4 use case diagrams (which each have 3-5 use cases). Again, Greg provided template https://docs.google.com/document/d/1jBaLHNLAAEPAqN7BCqZspq04X625YcIY/edit and some examples; https://drive.google.com/file/d/1_r0T_X7xg1zB9Vnt0CAREqIjXAOmi0MV/view
+ - Programming. Recommended that we start with the UI but we need to discuss this (like who will do what).
+
+
+
