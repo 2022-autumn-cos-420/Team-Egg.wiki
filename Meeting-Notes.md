@@ -392,7 +392,7 @@ Easy Tasks
  - Correct based on feedback on Deliverable 1
  - Sprint & Product Backlog
  - Kanban Board
- - Sprit Review
+ - Sprint Review
  - Github contribution (make sure people are hitting that "commit" button as we program)
 
 Hard Tasks
