@@ -401,7 +401,7 @@ Hard Tasks
  - Lots of Use Case Diagrams/Models. We need 10-20 use case descriptions and 2-4 use case diagrams (which each have 3-5 use cases). Again, Greg provided template https://docs.google.com/document/d/1jBaLHNLAAEPAqN7BCqZspq04X625YcIY/edit and some examples; https://drive.google.com/file/d/1_r0T_X7xg1zB9Vnt0CAREqIjXAOmi0MV/view
  - Programming. Recommended that we start with the UI but we need to discuss this (like who will do what).
 
-* 10/13 Meeting Notes
+#### 10/13 Meeting Notes
 
 Get back to updating project description document for deliverable 1 revisions
 
