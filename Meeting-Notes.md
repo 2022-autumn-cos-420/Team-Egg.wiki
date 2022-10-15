@@ -415,4 +415,23 @@ Brennan and Graham will focus on developing the front end/UI
 
 This was a work meeting
 
+# 10/16 Agenda
+Meeting Time: 1pm
+**Meeting is Online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Deliverable 2 (time: until it's done)
+
+- Check with everyone to see how everyone did over the past couple of days.
+- Fill in the gaps (most likely we'll all need to chip in for use cases to save Owen some suffering)
+- Do a final once-over with the requirements to make sure everything looks good.
+- Do a double check on the backlog documents, assign how much people did with each respective task.
+
+### Deliverable 3
+- Start planning early. Let's look at the document and see what we need to get done.
 
