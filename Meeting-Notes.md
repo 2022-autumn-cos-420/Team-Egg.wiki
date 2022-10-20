@@ -435,3 +435,16 @@ Attendees (will be updated if someone can't make it):
 ### Deliverable 3
 - Start planning early. Let's look at the document and see what we need to get done.
 
+# 10/20 Agenda
+Meeting Time: 5pm
+**Meeting is Online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Assignment 3
+ - Yep, that's it. We'll work on it until people are either done or dead. Maybe both.
+
