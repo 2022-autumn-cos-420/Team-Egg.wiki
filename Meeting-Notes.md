@@ -448,3 +448,18 @@ Attendees (will be updated if someone can't make it):
 ### Assignment 3
  - Yep, that's it. We'll work on it until people are either done or dead. Maybe both.
 
+# 10/22 Agenda
+Meeting Time: 1pm
+**Meeting is Online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Assignment 3
+- Final check-in. Make sure everyone is caught up.
+
+### Deliverable 3
+- Let's take a look over any revisions posted for the deliverable 2. Then start delegating things.
