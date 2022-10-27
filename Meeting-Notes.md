@@ -463,3 +463,25 @@ Attendees (will be updated if someone can't make it):
 
 ### Deliverable 3
 - Let's take a look over any revisions posted for the deliverable 2. Then start delegating things.
+
+# 10/27 Agenda
+Meeting Time: 5pm
+**Meeting is Online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Deliverable 3
+
+#### Fixing things
+- Talk about what went wrong with our Use Case stuff
+- Delegate Fixing.
+
+#### New Documents
+ - Do a quick confirmation with everyone what documents we need to do and what that entails.
+
+#### Programming
+ - Discuss what we should aim for by the due date, and who will be in charge of what.
