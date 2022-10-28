@@ -509,13 +509,16 @@ Attendees (will be updated if someone can't make it):
 ### Deliverable 3
 - Delegate stuff
 #### Sequence Diagrams
- - Match Process
- - Feedback
+ - Match Process            - Brennan
+ - Review Feedback          - Owen Bellow
  - Making Review Process    - Troy
  - Delete/ Modify Review    - Troy 
- - Login / Log out
- - Register
- - Modify Profile
+ - Login / Log out          - Troy
+ - Register                 - Graham
+ - Modify Profile           - Troy
 
-#### 
+#### Use Case Stuff
+ - Use Case Stuff           - Owen
 
+#### Programming
+ - Graham and Brennan work on getting fundamental form of match system.
