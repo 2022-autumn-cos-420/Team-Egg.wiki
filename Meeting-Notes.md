@@ -495,3 +495,27 @@ Attendees (will be updated if someone can't make it):
 - Create sequence diagrams
 
 - Everyone work on fixing components task before programming site
+
+# 10/28 Agenda
+Meeting Time: 3pm (theoretically)
+**Meeting is in person and online, Discord**
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+### Deliverable 3
+- Delegate stuff
+#### Sequence Diagrams
+ - Match Process
+ - Feedback
+ - Making Review Process    - Troy
+ - Delete/ Modify Review    - Troy 
+ - Login / Log out
+ - Register
+ - Modify Profile
+
+#### 
+
