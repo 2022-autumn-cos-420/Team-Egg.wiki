@@ -485,3 +485,13 @@ Attendees (will be updated if someone can't make it):
 
 #### Programming
  - Discuss what we should aim for by the due date, and who will be in charge of what.
+
+### 10/27 Meeting Notes
+
+- Follow comments Greg left on use case descriptions and add use case for “write a review”
+
+- Revise Deliverable 2 where Greg has commented/taken points off
+
+- Create sequence diagrams
+
+- Everyone work on fixing components task before programming site
