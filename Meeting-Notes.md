@@ -522,3 +522,21 @@ Attendees (will be updated if someone can't make it):
 
 #### Programming
  - Graham and Brennan work on getting fundamental form of match system.
+
+# 10/30
+
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+
+Meeting Time: 1pm (theoretically)
+**Meeting is in person and online, Discord**
+### Deliverable 3 (Until done)
+ - Role call, how far did everyone get with their respective tasks?
+ - Everyone work on any tasks that remain incomplete.
+ - Quality Check, make sure everything is done (check both assignment submit link and syllabus).
+
+### Plan for next time (20min)
+ - We have a long break before the next due date. Let's use that to get some work done on programming.
