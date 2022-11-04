@@ -540,3 +540,14 @@ Meeting Time: 1pm
 
 ### Plan for next time (20min)
  - We have a long break before the next due date. Let's use that to get some work done on programming.
+
+### 11/04 Meeting Notes
+
+Ask questions early to Professor Nelson
+
+Split tasks up more on the Zenhub board
+
+Define how the match system will work
+
+
+
