@@ -572,3 +572,20 @@ We need to diagram, envision, document, how the match system is suppose to work.
 
 #### Programming
 What are some components that we want to make this week?
+
+### Meeting Notes
+
+Updated Zenhub and assigned people to jobs
+
+Match system sequence diagram must be fixed. Still working on specifying the match system
+
+For at least half an hour Monday, everyone will work on Use Case Descriptions/Diagrams
+
+Troy will work on login, navbar, and routes
+
+Owen will work on color scheme and front page
+
+Brennan will work on match system search design
+
+Graham will work on Create Review page
+
