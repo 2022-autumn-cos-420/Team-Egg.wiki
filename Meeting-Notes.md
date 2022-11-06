@@ -549,5 +549,26 @@ Split tasks up more on the Zenhub board
 
 Define how the match system will work
 
+# 11/6 Agenda
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
 
+### Deliverable 4
 
+#### Zenhub (as we address the other parts of the meeting)
+Making issues on the zenhub board. Identify everything that we want to get done, separating into smaller tasks, then decide what to be done individually and what to be done as a group.
+
+#### Non Use Case Stuff
+What do we need to fix?
+
+#### Use Case Stuff
+Aim for a completion date before Friday, including a double check time. This way we can bother Greg to make sure it's correct.
+
+#### Match system
+We need to diagram, envision, document, how the match system is suppose to work.
+
+#### Programming
+What are some components that we want to make this week?
