@@ -589,3 +589,15 @@ Brennan will work on match system search design
 
 Graham will work on Create Review page
 
+# 11/10 Agenda
+
+### Deliverable 4 (Due Tuesday)
+
+#### Accursed Use Case
+- Let's buckle down and set up a plan to deal with this section. Identify all the material we can use for examples (and list them here). Have everyone work on them at least a little because it's clearly a blind spot for us.
+
+#### Domain Model
+- Quick glance through to make sure there aren't any more classes involved in the domain model we started in class.
+
+#### Programming
+- How's everyone doing on their respective spots? How far do you think you'd be able to get by Sunday meeting?
