@@ -601,3 +601,16 @@ Graham will work on Create Review page
 
 #### Programming
 - How's everyone doing on their respective spots? How far do you think you'd be able to get by Sunday meeting?
+
+# 11/12 Agenda
+
+### Deliverable 4 (Still due Tuesday)
+
+#### Accursed Use Case
+- Since we had a short Friday we've had to push this off until around now. But we need to get this done. I know it's painful but I suggest we don't end the meeting until this is done at minimum. We need to have something ready for Greg to check by the end of this day that way we have time to get corrections in.
+
+#### Things to fit in if we have time and energy (in order of importance).
+- Class Diagram
+- Fixing Sequence diagram with the new plan for the match system.
+- Fixing old documents based on changes that we've made.
+- Programming tasks.
