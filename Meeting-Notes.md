@@ -603,6 +603,12 @@ Graham will work on Create Review page
 - How's everyone doing on their respective spots? How far do you think you'd be able to get by Sunday meeting?
 
 # 11/12 Agenda
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+- Sean Whynot
 
 ### Deliverable 4 (Still due Tuesday)
 
