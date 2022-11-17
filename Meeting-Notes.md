@@ -627,7 +627,7 @@ Attendees (will be updated if someone can't make it):
 - Brennan Poitras
 - Troy Schotter
 - Graham Bridges
-- Sean Whynot
+- Sean Whynot [Absent]
 
 ### Project Programming
 - Need to set up a system to create courses. Refer to the domain diagram to identify what pieces of information we need.
