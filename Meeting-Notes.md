@@ -620,3 +620,22 @@ Attendees (will be updated if someone can't make it):
 - Fixing Sequence diagram with the new plan for the match system.
 - Fixing old documents based on changes that we've made.
 - Programming tasks.
+
+# 11/17 Agenda
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+- Sean Whynot
+
+### Project Programming
+- Need to set up a system to create courses. Refer to the domain diagram to identify what pieces of information we need.
+- Lots of Graphical UI work to be done
+- Class page (where you look at an individual class) and Review Page (where you look at an individual review) needs to be started
+- Match system page and LeaveReview Page needs to start having functionality.
+- Let's try to make sure each person is working on something different to avoid overlap.
+
+### Homework Programming
+- Where is everyone at?
+- Friday lab meeting to churn out a lot of work and help each other get through blocks.
