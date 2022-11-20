@@ -639,3 +639,34 @@ Attendees (will be updated if someone can't make it):
 ### Homework Programming
 - Where is everyone at?
 - Friday lab meeting to churn out a lot of work and help each other get through blocks.
+
+# 11/17 Agenda
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+- Sean Whynot
+
+### Homework (due this night)
+- How are you doing? Where are you at?
+
+### Project
+#### Deliverable 4
+- Lets look at any and all feedback posted. (check Miro, shared drive documentation, and brightspace)
+
+#### Deliverable 5
+- New Thing to add (pulled from syllabus):
+
+Create the Detailed Design document, with design patterns and design class diagram (35% of  Deliverable 5). 
+
+You need to pick 1 – 2 design patterns related to your application development, show how they  are implemented with class diagrams, and explain and justify your decision. 
+
+You will also show an overview design of your application with a class diagram. Your DCD  need to match your development and shows how design patterns are used.  
+
+You may break your DCD into more than two diagrams if it is too large. 
+
+- Confirm programming assignments, check which ones people will prioritize.
+
+#### Post Meeting
+-  Make sure to update zenhub once we're done discussing
