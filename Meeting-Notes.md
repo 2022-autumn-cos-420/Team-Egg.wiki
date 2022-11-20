@@ -666,6 +666,8 @@ You will also show an overview design of your application with a class diagram. 
 
 You may break your DCD into more than two diagrams if it is too large. 
 
+[Assigned for everyone, look through Class 21 and 22 slides]
+
 - Confirm programming assignments, check which ones people will prioritize.
 
 #### Post Meeting
