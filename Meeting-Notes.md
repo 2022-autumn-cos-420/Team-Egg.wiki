@@ -643,7 +643,7 @@ Attendees (will be updated if someone can't make it):
 # 11/17 Agenda
 Attendees (will be updated if someone can't make it):
 - Owen Bellow
-- Brennan Poitras
+- Brennan Poitras [absent]
 - Troy Schotter
 - Graham Bridges
 - Sean Whynot
