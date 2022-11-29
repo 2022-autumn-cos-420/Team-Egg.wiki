@@ -672,3 +672,6 @@ You may break your DCD into more than two diagrams if it is too large.
 
 #### Post Meeting
 -  Make sure to update zenhub once we're done discussing
+
+# 11/29 Notes
+- Command pattern for an undo system regarding class scheduling.
