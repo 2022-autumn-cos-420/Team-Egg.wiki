@@ -683,7 +683,7 @@ Attendees (will be updated if someone can't make it):
 - Brennan Poitras
 - Troy Schotter
 - Graham Bridges
-- Sean Whynot
+- Sean Whynot [absent]
 
 We're at the endgame let's go over what we need to do (as a group) and when they need/should to be done by.
 
