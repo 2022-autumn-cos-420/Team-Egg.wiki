@@ -698,5 +698,9 @@ We're at the endgame let's go over what we need to do (as a group) and when they
 ### Extra times to meet
  - Double check and confirm with everyone when they'll be able to meet. Be it online or in person.
 
+[Meeting 1pm Saturday to clean up Deliverable 6]
+[Meeting 1pm Sunday if Owen and Graham are alive preferred smaller meeting]
+[Aim to record 5pm Monday]
+
 ### Kanban
  - Before we end this meeting, one final update of the kanban board related to everything discussed here.
