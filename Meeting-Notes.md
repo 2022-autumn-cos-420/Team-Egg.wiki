@@ -675,3 +675,28 @@ You may break your DCD into more than two diagrams if it is too large.
 
 # 11/29 Notes
 - Command pattern for an undo system regarding class scheduling.
+
+
+# 12/8 Agenda 
+Attendees (will be updated if someone can't make it):
+- Owen Bellow
+- Brennan Poitras
+- Troy Schotter
+- Graham Bridges
+- Sean Whynot
+
+We're at the endgame let's go over what we need to do (as a group) and when they need/should to be done by.
+
+## Deliverable 6: Due Saturday
+ - What are our new documents that we need to complete, and who wants to get started on them?
+ - We have a bunch of documents to update based on some changes we've made regarding both the backend and how the match system is envisioned.
+
+## Presentation: Due Monday
+ - What is the state of our code at this point? How far do we think we can realistically get to? This will also go into how we answer the "Future Plans" document.
+ - Aim for the slides to be done by Sunday so we have time to correct mistakes and create the presentation.
+
+## Extra times to meet
+ - Double check and confirm with everyone when they'll be able to meet. Be it online or in person.
+
+## Kanban
+ - Before we end this meeting, one final update of the kanban board related to everything discussed here.
